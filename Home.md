@@ -13,7 +13,9 @@ v0.1.0 Added affording price, auto resource incoming, and managed probability of
 
 **CivBuilder Beta** <br>
 v0.0.1 Completely changed UI. Suitable with different browser sizes, finally! Polished designs and icons. Cleaner event logs.
---------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 **Goals <br>**
 
 1. Create an age system which progresses with technological developments.
