@@ -11,7 +11,7 @@ v0.0.5 Added icons and resource counter<br>
 v0.1.0 Added affording price, auto resource incoming, and managed probability of events.<br><br>
 
 
-**CivBuilder Beta<br>**
+**CivBuilder Beta <br>**
 v0.0.1 Completely changed UI. Suitable with different browser sizes, finally! Polished designs and icons. Cleaner event logs.
 --------------------------------------------------------------------------------------------------------------------------------------------
 **Goals <br>**
