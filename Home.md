@@ -13,4 +13,12 @@ v0.1.0 Added affording price, auto resource incoming, and managed probability of
 
 **CivBuilder Beta<br>**
 v0.0.1 Completely changed UI. Suitable with different browser sizes, finally! Polished designs and icons. Cleaner event logs.
+--------------------------------------------------------------------------------------------------------------------------------------------
+**Goals <br>**
 
+1. Create an age system which progresses with technological developments.
+2. Make multiplayer support with simple and fast war.
+3. Middle Ages
+4. Space Ages (One day, but not so soon.)
+5. Different evolution routes
+6. Maintain F/OSS!
