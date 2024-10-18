@@ -1,6 +1,6 @@
 Welcome to the civbuilder wiki! <br> <br>
 
-**Progress <br> **
+**Progress <br>**
 
 **CivBuilder Alpha <br>**
 v0.0.1 Added background and favicon<br>
